@@ -11,7 +11,7 @@
   ],
   "repository": "github:Peritoz/pattern-analysis-engine",
   "engines": {
-    "node": ">= 12"
+    "node": ">= 24"
   },
   "packageManager": "pnpm@10.22.0",
   "scripts": {
